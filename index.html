@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather Dashboard by Dewi Resmiyanti</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar glass">
+    <h1 class="logo">🌤 Weather Dashboard</h1>
+    <div class="nav-actions">
+        <button id="themeToggle" class="btn small">🌓</button>
+        <button id="tempToggle" class="btn small">°C / °F</button>
+        <button id="refreshBtn" class="btn small">🔄</button>
+    </div>
+</header>
+
+<section class="search-section">
+    <div class="search-container glass">
+        <input type="text" id="searchCity" placeholder="Cari kota...">
+        <button id="searchBtn" class="btn search">Cari</button>
+        <div id="suggestions" class="suggestions"></div>
+    </div>
+</section>
+
+<section id="favoriteBox" class="glass favorite-section">
+    <h2>⭐ Kota Favorit</h2>
+    <div id="favoriteList" class="favorite-list"></div>
+</section>
+
+<div id="loading" class="loading hidden">
+    <div class="spinner"></div>
+    <p>Memuat data cuaca...</p>
+</div>
+
+<section id="currentWeather" class="current-weather glass"></section>
+
+<section class="forecast-section">
+    <h2>📅 Ramalan Cuaca 5 Hari</h2>
+    <div id="forecast" class="forecast-grid"></div>
+</section>
+
+<footer class="footer">
+    Made with 💖 by <b>Dewi Resmiyanti</b>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
